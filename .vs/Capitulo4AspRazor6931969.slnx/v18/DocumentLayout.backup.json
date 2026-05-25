@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cjfac\\source\\repos\\Capitulo4AspRazor6931969\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5498A378-DD59-530E-3FCA-BE6E5C9BD6D3}|Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969.csproj|c:\\users\\cjfac\\source\\repos\\capitulo4asprazor6931969\\capitulo4asprazor6931969\\models\\oficina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5498A378-DD59-530E-3FCA-BE6E5C9BD6D3}|Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969.csproj|solutionrelative:capitulo4asprazor6931969\\models\\oficina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5498A378-DD59-530E-3FCA-BE6E5C9BD6D3}|Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969.csproj|c:\\users\\cjfac\\source\\repos\\capitulo4asprazor6931969\\capitulo4asprazor6931969\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5498A378-DD59-530E-3FCA-BE6E5C9BD6D3}|Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969.csproj|solutionrelative:capitulo4asprazor6931969\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5498A378-DD59-530E-3FCA-BE6E5C9BD6D3}|Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969.csproj|c:\\users\\cjfac\\source\\repos\\capitulo4asprazor6931969\\capitulo4asprazor6931969\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5498A378-DD59-530E-3FCA-BE6E5C9BD6D3}|Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969.csproj|solutionrelative:capitulo4asprazor6931969\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5498A378-DD59-530E-3FCA-BE6E5C9BD6D3}|Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969.csproj|c:\\users\\cjfac\\source\\repos\\capitulo4asprazor6931969\\capitulo4asprazor6931969\\data\\capitulo4asprazor6931969context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5498A378-DD59-530E-3FCA-BE6E5C9BD6D3}|Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969.csproj|solutionrelative:capitulo4asprazor6931969\\data\\capitulo4asprazor6931969context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Oficina.cs",
+              "DocumentMoniker": "C:\\Users\\cjfac\\source\\repos\\Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969\\Models\\Oficina.cs",
+              "RelativeDocumentMoniker": "Capitulo4AspRazor6931969\\Models\\Oficina.cs",
+              "ToolTip": "C:\\Users\\cjfac\\source\\repos\\Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969\\Models\\Oficina.cs",
+              "RelativeToolTip": "Capitulo4AspRazor6931969\\Models\\Oficina.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:09:53.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\cjfac\\source\\repos\\Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969\\appsettings.json",
+              "RelativeDocumentMoniker": "Capitulo4AspRazor6931969\\appsettings.json",
+              "ToolTip": "C:\\Users\\cjfac\\source\\repos\\Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969\\appsettings.json",
+              "RelativeToolTip": "Capitulo4AspRazor6931969\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAC8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T02:50:28.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cjfac\\source\\repos\\Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969\\Program.cs",
+              "RelativeDocumentMoniker": "Capitulo4AspRazor6931969\\Program.cs",
+              "ToolTip": "C:\\Users\\cjfac\\source\\repos\\Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969\\Program.cs",
+              "RelativeToolTip": "Capitulo4AspRazor6931969\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T02:47:40.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Capitulo4AspRazor6931969Context.cs",
+              "DocumentMoniker": "C:\\Users\\cjfac\\source\\repos\\Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969\\Data\\Capitulo4AspRazor6931969Context.cs",
+              "RelativeDocumentMoniker": "Capitulo4AspRazor6931969\\Data\\Capitulo4AspRazor6931969Context.cs",
+              "ToolTip": "C:\\Users\\cjfac\\source\\repos\\Capitulo4AspRazor6931969\\Capitulo4AspRazor6931969\\Data\\Capitulo4AspRazor6931969Context.cs",
+              "RelativeToolTip": "Capitulo4AspRazor6931969\\Data\\Capitulo4AspRazor6931969Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T02:45:55.908Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

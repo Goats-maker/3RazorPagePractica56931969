@@ -1,0 +1,14 @@
+﻿@page
+@model Capitulo4AspRazor6931969.Pages.Empleados.AgregarEmpleadosModel
+
+<h1>Ingresar nuevos empleados</h1>
+
+<form class="form-group" method="post">
+    <input class="form-control" type="text" asp-for="Empleado.Nombre" placeholder="Nombre">
+    <input class="form-control" type="number" asp-for="Empleado.Edad" placeholder="Edad">
+    <input class="form-control" type="email" asp-for="Empleado.Email" placeholder="Email">
+    <input class="form-control" type="text" asp-for="Empleado.Direccion" placeholder="Direccion">
+    <input class="form-control" type="text" asp-for="Empleado.Telefono" placeholder="Teléfono">
+    <input class="form-control" type="text" asp-for="Empleado.Departamento" placeholder="Departamento">
+    <button type="submit">Cargar Empleado</button>
+</form>

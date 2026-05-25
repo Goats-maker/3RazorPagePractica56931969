@@ -1,0 +1,26 @@
+﻿@page
+@model Capitulo4AspRazor6931969.Pages.Empleados.IndexModel
+
+<h1>Empleados del sistema</h1>
+
+<table class="table table-striped mt-3">
+    <thead class="table-dark">
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Email</th>
+            <th>Departamento</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var empleado in Model.Empleados)
+        {
+            <tr>
+                <td>@empleado.Nombre</td>
+                <td>@empleado.Edad</td>
+                <td>@empleado.Email</td>
+                <td>@empleado.Departamento</td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,46 @@
+﻿@page
+@model Capitulo4AspRazor6931969.Pages.CrearOficinasModel
+
+@{
+    ViewData["Title"] = "Crear Oficina";
+}
+
+<h1>Crear Oficina</h1>
+
+<h4>Oficina</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Oficina.Nombre" class="control-label"></label>
+                <input asp-for="Oficina.Nombre" class="form-control" />
+                <span asp-validation-for="Oficina.Nombre" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Oficina.Direccion" class="control-label"></label>
+                <input asp-for="Oficina.Direccion" class="form-control" />
+                <span asp-validation-for="Oficina.Direccion" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Oficina.Telefono" class="control-label"></label>
+                <input asp-for="Oficina.Telefono" class="form-control" />
+                <span asp-validation-for="Oficina.Telefono" class="text-danger"></span>
+            </div>
+            <div class="form-group mt-2">
+                <input type="submit" value="Crear" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="mt-3">
+    <a asp-page="/Oficinas/Index" class="btn btn-secondary">Ver Oficinas</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

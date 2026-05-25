@@ -1,0 +1,26 @@
+﻿@page
+@model Capitulo4AspRazor6931969.Pages.Oficinas.IndexModel
+
+<h1>Oficinas del sistema</h1>
+
+<a class="btn btn-primary mb-3" asp-page="/CrearOficinas">Nueva Oficina</a>
+
+<table class="table table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Nombre</th>
+            <th>Dirección</th>
+            <th>Teléfono</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var oficina in Model.Oficinas)
+        {
+            <tr>
+                <td>@oficina.Nombre</td>
+                <td>@oficina.Direccion</td>
+                <td>@oficina.Telefono</td>
+            </tr>
+        }
+    </tbody>
+</table>
